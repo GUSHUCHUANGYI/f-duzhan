@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>FileTransferStation</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RecentResizeSupport\FileTransferStation.RecentResizeSupport.csproj" />
+    <EmbeddedResource Include="FileTransferStation.fonts.SourceHanSans-Bold.otf" LogicalName="FileTransferStation.fonts.SourceHanSans-Bold.otf" />
+    <EmbeddedResource Include="FileTransferStation.assets.crest-ui.png" LogicalName="FileTransferStation.assets.crest-ui.png" />
+    <EmbeddedResource Include="FileTransferStation.assets.crest.png" LogicalName="FileTransferStation.assets.crest.png" />
+    <EmbeddedResource Include="FileTransferStation.assets.f-clear.png" LogicalName="FileTransferStation.assets.f-clear.png" />
+  </ItemGroup>
+</Project>
